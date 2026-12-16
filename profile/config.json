@@ -1,0 +1,81 @@
+{
+  "username": "KaavyaGala546",
+  "name": "KAAVYA",
+  "role": "CS & AI @ University of York · Founder & CEO @ Bocadoh · building applied AI, full-stack & quant systems",
+  "location": "Mumbai, India",
+  "photo": "profile/photo.jpg",
+  "photoCrop": null,
+
+  "about": [
+    { "message": "Building Lumen, floor intelligence for restaurants", "when": "today" },
+    { "message": "Learning quant systems and market data pipelines", "when": "this week" },
+    { "message": "Shipped DocuMind-AI, chat with your documents", "when": "Apr 2026" },
+    { "message": "Started building in public on GitHub", "when": "2024" }
+  ],
+
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "SQL", "icon": "sql", "fallback": "database" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "LangGraph", "icon": "langgraph" },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Framer", "icon": "framer" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Figma", "icon": "figma" }
+  ],
+
+  "projects": [
+    {
+      "name": "Lumen-Ai",
+      "url": "https://github.com/KaavyaGala546/Lumen-Ai",
+      "description": "Floor intelligence for Indian restaurants: live table alerts, labour, revenue and GST invoicing.",
+      "language": "TypeScript",
+      "tags": ["saas", "vite", "sqlite"]
+    },
+    {
+      "name": "DocuMind-AI",
+      "url": "https://github.com/KaavyaGala546/DocuMind-AI",
+      "description": "Upload documents and chat with them, powered by retrieval-augmented generation.",
+      "language": "Python",
+      "tags": ["rag", "langchain", "streamlit"]
+    },
+    {
+      "name": "TARS",
+      "url": "https://github.com/KaavyaGala546/TARS---Threat-Analysis-Response-System",
+      "description": "Threat Analysis & Response System that flags and triages security events.",
+      "language": "Python",
+      "tags": ["security", "ai"]
+    },
+    {
+      "name": "Paper-Portfolio",
+      "url": "https://github.com/KaavyaGala546/The-Paper-Portfolio",
+      "description": "A paper-styled personal portfolio site with hand-made, tactile details.",
+      "language": "HTML",
+      "tags": ["portfolio", "web"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/kaavyagala/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/KaavyaGala546", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/kaavya-gala/", "icon": "linkedin", "fallback": "linkedin" },
+    { "label": "Email", "url": "mailto:kaavyagala@gmail.com", "icon": "mail", "fallback": "mail" }
+  ],
+
+  "colors": {
+    "light": {
+      "bg": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "bg": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
