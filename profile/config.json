@@ -33,29 +33,28 @@
       "icon": "typescript"
     },
     {
-      "name": "C++",
-      "icon": "cplusplus"
-    },
-    {
-      "name": "Rust",
-      "icon": "rust"
+      "name": "JavaScript",
+      "icon": "javascript"
     },
     {
       "name": "SQL",
-      "icon": "sql",
-      "fallback": "database"
+      "icon": "sqlite"
     },
     {
       "name": "FastAPI",
       "icon": "fastapi"
     },
     {
-      "name": "LangGraph",
-      "icon": "langgraph"
+      "name": "scikit-learn",
+      "icon": "scikitlearn"
     },
     {
-      "name": "OpenCV",
-      "icon": "opencv"
+      "name": "TensorFlow",
+      "icon": "tensorflow"
+    },
+    {
+      "name": "pandas",
+      "icon": "pandas"
     },
     {
       "name": "Next.js",
@@ -66,20 +65,20 @@
       "icon": "react"
     },
     {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
       "name": "Tailwind",
       "icon": "tailwindcss"
     },
     {
-      "name": "Framer",
-      "icon": "framer"
+      "name": "MongoDB",
+      "icon": "mongodb"
     },
     {
-      "name": "Supabase",
-      "icon": "supabase"
-    },
-    {
-      "name": "Figma",
-      "icon": "figma"
+      "name": "Redis",
+      "icon": "redis"
     }
   ],
   "projects": [
