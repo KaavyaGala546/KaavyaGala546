@@ -710,7 +710,7 @@ const builders = [
   ["languages", languagesCard],
   ["streak", streakCard],
   ["projects", projectsHeadCard],
-  ...config.projects.slice(0, 4).map((p, i) => [`project-${i + 1}`, (th) => projectCard(th, p, i)]),
+  ...config.projects.slice(0, 6).map((p, i) => [`project-${i + 1}`, (th) => projectCard(th, p, i)]),
   ...config.links.slice(0, 4).map((l, i) => [`link-${i + 1}`, (th) => linkCard(th, l, i)]),
   ["footer", footerCard],
 ];
@@ -754,7 +754,7 @@ const readme = [
   `<p align="center">${picture("streak", "100%")}</p>`,
   `<p align="center">${picture("projects", "100%")}</p>`,
   `<p align="center">\n` +
-    config.projects.slice(0, 4).map((p, i) => linked(p.url, picture(`project-${i + 1}`, "49%"))).join("\n") +
+    config.projects.slice(0, 6).map((p, i) => linked(p.url, picture(`project-${i + 1}`, "49%"))).join("\n") +
     `\n</p>`,
   `<p align="center">\n` +
     config.links.slice(0, 4).map((l, i) => linked(l.url, picture(`link-${i + 1}`, "23%"))).join("\n") +

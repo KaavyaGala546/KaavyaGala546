@@ -106,6 +106,17 @@
       ]
     },
     {
+      "name": "AlgoTrader",
+      "url": "https://github.com/KaavyaGala546/AlgoTrader-ScannerPRO",
+      "description": "Level-based market scanner for NSE, BSE and MCX: six-timeframe levels and NIFTY 500 breakout scans.",
+      "language": "Python",
+      "tags": [
+        "trading",
+        "nicegui",
+        "pandas"
+      ]
+    },
+    {
       "name": "DocuMind-AI",
       "url": "https://github.com/KaavyaGala546/DocuMind-AI",
       "description": "Team project: clusters, maps and summarises document collections with TF-IDF and SBERT.",
@@ -113,6 +124,17 @@
       "tags": [
         "nlp",
         "clustering"
+      ]
+    },
+    {
+      "name": "property-listing",
+      "url": "https://github.com/KaavyaGala546/property-listing",
+      "description": "Full-stack real-estate listings: filters, grid or map view, saved homes and recommendations.",
+      "language": "JavaScript",
+      "tags": [
+        "nextjs",
+        "express",
+        "mongodb"
       ]
     },
     {
